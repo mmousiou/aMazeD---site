@@ -1,0 +1,250 @@
+<!DOCTYPE html>
+<html lang="el">
+
+<head>
+    <meta charset="utf-8" />
+    <meta http-equiv="X-UA-Compatible" content="IE=edge" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <!-- Bootstrap -->
+    <link href="css/bootstrap-4.3.1.css" rel="stylesheet" />
+    <style>
+        body {
+            background-color: #f3f3f3;
+        }
+        
+        .info {
+            padding: 20px;
+            background-color: #4981fa;
+            color: white;
+        }
+        
+        .closebtn {
+            margin-left: 15px;
+            color: white;
+            font-weight: bold;
+            float: right;
+            font-size: 22px;
+            line-height: 20px;
+            cursor: pointer;
+            transition: 0.3s;
+        }
+        
+        .closebtn:hover {
+            color: black;
+        }
+    </style>
+    <title>Πληροφορίες</title>
+</head>
+
+<body>
+    <!-- navbar -->
+    <nav class="navbar fixed-top navbar-expand-lg navbar-light bg-light">
+        <a class="navbar-brand" href="maze.html">
+            <img src="images/logo_amazed.png" width="120" alt="mazeGame">
+        </a>
+        <button class="navbar-toggler" type="button" data-toggle="collapse" data-target="#navbarSupportedContent1" aria-controls="navbarSupportedContent1" aria-expanded="false" aria-label="Toggle navigation"> <span class="navbar-toggler-icon"></span> </button>
+        <div class="collapse navbar-collapse" id="navbarSupportedContent1">
+            <ul class="navbar-nav mr-auto">
+                <li class="nav-item"><a class="nav-link" href="maze.html">Επιστροφή στο Παιχνίδι</a></li>
+                <li class="nav-item "><a class="nav-link" href="#info">Πληροφορίες</a></li>
+                <li class="nav-item"><a class="nav-link" href="#functionality">Λειτουργικότητα</a></li>
+                <li class="nav-item"><a class="nav-link" href="#blocks">Blocks</a></li>
+                <li class="nav-item"><a class="nav-link" href="#results">Αποτελέσματα</a></li>
+            </ul>
+        </div>
+    </nav>
+    <header>
+    </header>
+
+    <div class="container">
+        <!-- main -->
+        <main>
+
+            <section id="info" style="padding-top: 80px">
+                <div class="row">
+                    <div class="col-12">
+                        <h3>Πληροφορίες</h3>
+                        <hr />
+                        <p> Το aMazeD είναι ένα εκπαιδευτικό παιχνίδι που δημιουργήθηκε με τη χρήση της βιβλιοθήκης <a href='https://developers.google.com/blockly' target="_blank">Blockly</a> και την επέκταση της λειτουργικότητας των παιχνιδιών <a href="https://blockly.games/"
+                                target="_blank">Blockly Games.</a></p>
+                        <p>Ο κώδικας του παιχνιδιού είναι διαθέσιμος στο <a href="https://github.com/mmousiou/mazeWithComments" target="_blank">GitHub</a> .</p>
+                    </div>
+                </div>
+            </section>
+
+
+            <section id="functionality" style="padding-top: 80px">
+                <h4>Λειτουργικότητα παιχνιδιού</h4>
+                <hr />
+                <div class="container">
+                    <div class="row">
+                        <div class="col-12">
+                            <p>Το παιχνίδι αποτελείται από 10 επίπεδα τα οποία χωρίζονται σε δυο κατηγορίες.</p>
+                            <ul>
+                                <li>Τα επίπεδα 1-6 συνθέτουν την πρώτη κατηγορία του παιχνιδιού που είναι ένας Λαβύρινθος. Ο παίκτης με την κατάλληλη επιλογή block πρέπει να δημιουργήσει ένα πρόγραμμα για να φτάσει ο χαρακτήρας στο τέλος του λαβυρίνθου.</li>
+                                <li> Τα επίπεδα 7-10 συνθέτουν την δεύτερη κατηγορία του παιχνιδιού που είναι η Ζωγραφική. Ο παίκτης πρέπει με την κατάλληλη επιλογή block να δημιουργήσει ένα πρόγραμμα που θα σχεδιάσει το ζητούμενο σχήμα.</li>
+                            </ul>
+                            <p> Για τον έλεγχο και του κώδικα και την υποβολή απάντησης ο χρήστης έχει στην διάθεσή του τα ακόλουθα κουμπιά:</p>
+                        </div>
+                    </div>
+                    <div class="row">
+                        <div class="col-lg-4 col-md-6 col-sm-12 text-center">
+                            <img class="rounded" alt="play" src="images/play.png" data-holder-rendered="true">
+                            <h5>Κουμπί "Παίξε"</h5>
+                            <p>Πατώντας το "Παίξε" μπορείτε να δείτε την την κίνηση του παίκτη ανάλογα με τον κώδικά σας. Όταν εκτελεστούν οι εντολές από τα blocks που έχετε στοιβάξει θα πρέπει να πατήσετε επαναφορά για να επιστρέψει ο παίκτης σας στην εκκίνηση.</p>
+                        </div>
+                        <div class="col-lg-4 col-md-6 col-sm-12 text-center">
+                            <img class="rounded" alt="reset" src="images/reset.png" data-holder-rendered="true">
+                            <h5>Κουμπί "Επαναφορά"</h5>
+                            <p>Πατώντας "Επαναφορά" δεν εκτελείται ο κώδικας των blocks και επιστρέφει ο παίκτης σας στην εκκίνηση. </p>
+                        </div>
+                        <div class="col-lg-4 col-md-6 col-sm-12 text-center">
+                            <img class="rounded" alt="submit" src="images/submit.png" data-holder-rendered="true">
+                            <h5>Κουμπί "Υποβολή"</h5>
+                            <p>Με την "Υποβολή" υποβάλλετε την απάντησή σας είτε είναι σωστή είτε λανθασμένη. Πρέπει να πατήσετε "Υποβολή" για να περάσετε στο επόμενο επίπέδο. </p>
+                        </div>
+                    </div>
+                </div>
+            </section>
+
+            <section id="blocks" style="padding-top: 80px">
+                <h4>Blocks</h4>
+                <hr />
+                <div class="container mt-12 col-12">
+                    <div class="row justify-content-lg-start">
+                        <ul class="list-unstyled" style="padding-top: 10px">
+                            <li class="media">
+                                <img class="mr-2" src="images/move_forward.png" alt="Generic placeholder image" />
+                                <div class="media-body">
+                                    <h5 class="mt-0 mb-0">Προχώρησε ευθεία</h5>
+                                    Ο παίκτης προχωρά ευθεία για ένα βήμα.
+                                </div>
+                            </li>
+                        </ul>
+                        <ul class="list-unstyled" style="padding-top: 10px">
+                            <li class="media">
+                                <img class="mr-2" src="images/turn_left.png" alt="Generic placeholder image" />
+                                <div class="media-body">
+                                    <h5 class="mt-0 mb-0">Στρίψε αριστερά/δεξιά</h5>
+                                    Ο παίκτης στρίβει επί τόπου αριστερά ή δεξιά ανάλογα με την επιλογή του χρήστη.
+                                </div>
+                            </li>
+                        </ul>
+                        <ul class="list-unstyled" style="padding-top: 10px">
+                            <li class="media">
+                                <img class="mr-2" src="images/if_path.png" alt="Generic placeholder image" />
+                                <div class="media-body">
+                                    <h5 class="mt-0 mb-0">Αν υπάρχει διαδρομή μπροστά/αριστερά/δεξιά </h5>
+                                    Αν υπάρχει διαδρομή στην κατεύθυνση που επιλέγει ο χρήστης εκτελείται το block που βρίσκεται μέσα στο "κάνε". Για παράδειγμα αν μπει το block "προχώρησε μπροστά" ο παίκτης θα προχωρήσει ένα βήμα μπροστά όταν υπάρχει διαδρομή (μπροστά/αριστερά/δεξιά) ανάλογα
+                                    με την επιλογή.
+                                </div>
+                            </li>
+                        </ul>
+                        <ul class="list-unstyled" style="padding-top: 10px">
+                            <li class="media">
+                                <img class="mr-2" src="images/if_path_else.png" alt="Generic placeholder image" />
+                                <div class="media-body">
+                                    <h5 class="mt-1 mb-0">Αν υπάρχει διαδρομή μπροστά/αριστερά/δεξιά ..(συνθήκη)..αλλιώς..(εναλλακτική συνθήκη)</h5>
+                                    Αν υπάρχει διαδρομή προς την κατεύθυνση που επιλέγει ο χρήστης εκτελείται το block στο "κάνε". Αν δεν υπάρχει διαδρομή προς αυτή την κατεύθυνση εκτελείται το block στο "αλλιώς".
+                                </div>
+                            </li>
+                        </ul>
+                        <ul class="list-unstyled" style="padding-top: 10px">
+                            <li class="media">
+                                <img class="mr-2" src="images/repeat.png" alt="Generic placeholder image" />
+                                <div class="media-body">
+                                    <h5 class="mt-1 mb-0">Επανέλαβε ν-φορές</h5>
+                                    Επαναλαμβάνεται το block μέσα στο "κάνε" όσες φορές επιλέγει ο χρήστης.
+                                </div>
+                            </li>
+                        </ul>
+                        <ul class="list-unstyled" style="padding-top: 10px">
+                            <li class="media">
+                                <img class="mr-2" src="images/maze_forever.png" alt="Generic placeholder image" />
+                                <div class="media-body">
+                                    <h5 class="mt-2 mb-0">Επανέλαβε μέχρι...τέρμα</h5>
+                                    Επαναλαμβάνεται το block στο "κάνε" μέχρι να φτάσει ο παίκτης στο τέρμα.
+                                </div>
+                            </li>
+                        </ul>
+                        <ul class="list-unstyled" style="padding-top: 10px">
+                            <li class="media">
+                                <img class="mr-2" src="images/draw_move_forward.png" alt="Generic placeholder image" />
+                                <div class="media-body">
+                                    <h5 class="mt-0 mb-0">Κινήσου μπροστά κ-pixel </h5>
+                                    Το πινέλο κινείται μπροστά κατά το ορισμένο ποσό (οι μονάδες μέτρησης είναι σε pixel).
+                                </div>
+                            </li>
+                        </ul>
+                        <ul class="list-unstyled" style="padding-top: 10px">
+                            <li class="media">
+                                <img class="mr-2" src="images/draw_turn.png" alt="Generic placeholder image" />
+                                <div class="media-body">
+                                    <h5 class="mt-0 mb-0">Στρίψε δεξιά/αριστερά κατά μ-μοίρες </h5>
+                                    Το πινέλο στρίβει δεξιά/αριστερά ανάλογα με την επιλογή του χρήστη τόσες μοίρες όσες επιλέγει ο χρήστης από το δεύτερο πτυσσόμενο μενού επιλογής.
+                                </div>
+                            </li>
+                        </ul>
+                        <ul class="list-unstyled" style="padding-top: 10px">
+                            <li class="media">
+                                <img class="mr-2" src="images/draw_color.png" alt="Generic placeholder image" />
+                                <div class="media-body">
+                                    <h5 class="mt-0 mb-0">Κάνε το χρώμα... </h5>
+                                    Αλλάζει το χρώμα του πινέλου ανάλογα με την επιλογή του χρήστη.
+                                </div>
+                            </li>
+                        </ul>
+                    </div>
+                </div>
+            </section>
+
+            <section id="results" style="padding-top: 80px">
+                <div class="row">
+                    <div class="col-12">
+                        <h3>Αποτελέσματα</h3>
+                        <hr />
+                        <p>Με την ολοκλήρωση του παιχνιδιού εμφανίζεται η σελίδα των αποτελεσμάτων με τα δεδομένα ανά επίπεδο και την συνολική βαθμολογία του παιχνιδιού. Για να εμφανιστούν τα αποτελέσματα είναι απαραίτητο να εισάγετε ένα όνομα και μια έγκυρη
+                            διεύθυνση e-mail. </p>
+                        <div class="info">
+                            <span class='closebtn' onclick="this.parentElement.style.display='none';">&times;</span> Γίνεται μόνο στατιστική χρήση των δεδομένων σας και με την επιλογή "Νέο Παιχνίδι" διαγράφονται αυτόματα.
+                        </div>
+                    </div>
+            </section>
+        </main>
+        </div>
+
+
+        <footer style="padding-top: 80px" class="text-center">
+            <hr />
+            <div class="container">
+                <div class="row">
+                    <div class="col-12">
+
+                        <img class="rounded mr-5" alt="built on blockly" src="images/logo_built_on.png" style='width: 200px;' data-holder-rendered="true">
+
+                        <img class="rounded mt-3" alt="reset" src="images/title.png" data-holder-rendered="true">
+
+                    </div>
+                </div>
+            </div>
+            <hr />
+        </footer>
+
+        <footer class="text-center">
+            <div class="container">
+                <div class="row">
+                    <div class="col-12">
+                        <p>Copyright ©2021 mmousiou. All rights reserved.</p>
+                    </div>
+                </div>
+            </div>
+        </footer>
+
+        <!-- jQuery (necessary for Bootstrap's JavaScript plugins) -->
+        <script src="maze/js/jquery-3.3.1.min.js"></script>
+        <!-- Include all compiled plugins (below), or include individual files as needed -->
+        <script src="maze/js/popper.min.js"></script>
+        <script src="maze/js/bootstrap-4.3.1.js"></script>
+</body>
+
+</html>
